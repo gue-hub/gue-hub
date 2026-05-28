@@ -41,27 +41,27 @@ I build production-grade Roblox experiences end-to-end — gameplay systems, mon
 
 <table>
   <tr>
-    <td width="50%">
-      <a href="https://github.com/gue-hub/luau-signal">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=gue-hub&repo=luau-signal&theme=tokyonight&hide_border=true" alt="luau-signal"/>
-      </a>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/gue-hub/luau-signal">luau-signal</a></h4>
+      <p>Lightweight signal/event class for Luau — drop-in <code>BindableEvent</code> alternative with free-runner thread reuse.</p>
+      <sub><code>Luau</code> &nbsp;·&nbsp; <a href="https://github.com/gue-hub/luau-signal/releases/tag/v1.0.0">v1.0.0</a></sub>
     </td>
-    <td width="50%">
-      <a href="https://github.com/gue-hub/roblox-datastore-safe">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=gue-hub&repo=roblox-datastore-safe&theme=tokyonight&hide_border=true" alt="roblox-datastore-safe"/>
-      </a>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/gue-hub/roblox-datastore-safe">roblox-datastore-safe</a></h4>
+      <p>Production-grade DataStore wrapper — session locking, exponential-backoff retries, schema migrations, auto-save.</p>
+      <sub><code>Luau</code> &nbsp;·&nbsp; <a href="https://github.com/gue-hub/roblox-datastore-safe/releases/tag/v1.0.0">v1.0.0</a></sub>
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <a href="https://github.com/gue-hub/roblox-tycoon-kit">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=gue-hub&repo=roblox-tycoon-kit&theme=tokyonight&hide_border=true" alt="roblox-tycoon-kit"/>
-      </a>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/gue-hub/roblox-tycoon-kit">roblox-tycoon-kit</a></h4>
+      <p>Modular tycoon framework — plot assignment, droppers, buyable buttons, server-authoritative purchases.</p>
+      <sub><code>Luau</code> &nbsp;·&nbsp; <a href="https://github.com/gue-hub/roblox-tycoon-kit/releases/tag/v1.0.0">v1.0.0</a></sub>
     </td>
-    <td width="50%">
-      <a href="https://github.com/gue-hub/dodging-npc">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=gue-hub&repo=dodging-npc&theme=tokyonight&hide_border=true" alt="dodging-npc"/>
-      </a>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/gue-hub/dodging-npc">dodging-npc</a></h4>
+      <p>Roblox NPC behaviour — patrolling waypoint follower that dodges incoming projectiles using state-machine AI.</p>
+      <sub><code>Luau</code></sub>
     </td>
   </tr>
 </table>
