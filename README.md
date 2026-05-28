@@ -77,15 +77,6 @@ I build production-grade Roblox experiences end-to-end — gameplay systems, mon
 
 ---
 
-### GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gue-hub&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gue-hub&layout=compact&theme=tokyonight&hide_border=true&hide=html,css,scss" alt="Top languages"/>
-</p>
-
----
-
 ### Contact
 
 - **Roblox** &nbsp;·&nbsp; [profile](https://www.roblox.com/users/478536433)
